@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://safiullahportfolio.github.io/sitemap.xml
