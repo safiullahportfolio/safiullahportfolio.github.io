@@ -23,16 +23,6 @@
 - Services: https://safiullahportfolio.github.io/services
 - About: https://safiullahportfolio.github.io/about
 - Contact: https://safiullahportfolio.github.io/contact
-- Blog: https://safiullahportfolio.github.io/blog/
-
-## Writing
-- Blog index: https://safiullahportfolio.github.io/blog/
-- How much does SEO cost in Dubai: https://safiullahportfolio.github.io/blog/seo-cost-dubai
-- Search Console AI reporting for UAE sites: https://safiullahportfolio.github.io/blog/search-console-ai-reporting-uae
-- Google AI Overviews in the UAE: https://safiullahportfolio.github.io/blog/google-ai-overviews-uae
-- Google reviews for UAE businesses: https://safiullahportfolio.github.io/blog/google-reviews-uae-business
-- UAE e-commerce website requirements 2027: https://safiullahportfolio.github.io/blog/ecommerce-website-requirements-uae
-- A new business in Dubai: first 90 days of website and SEO: https://safiullahportfolio.github.io/blog/new-business-website-seo-first-90-days
 
 ## Contact
 - WhatsApp: https://wa.me/971562221544
