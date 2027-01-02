@@ -385,8 +385,7 @@ svg{width:18px;height:18px;stroke:currentColor;fill:none;stroke-width:1.7;stroke
   .chip.serp .q{font-size:11.5px;padding:6px 10px}
   .chip.chart{display:none}
   .hero-photo .tag{left:12px;top:12px;bottom:auto;font-size:10px;padding:7px 11px}
-  .crumb b,.crumb span:last-of-type{display:none}
-  .crumb{font-size:10.5px;letter-spacing:.14em}
+  .crumb{font-size:10.5px;letter-spacing:.12em;gap:7px;flex-wrap:wrap}
   .stat .top{font-size:9.5px;letter-spacing:.12em}
   .stats{grid-template-columns:1fr 1fr;margin-top:44px}
   .stat{padding:22px 18px}
