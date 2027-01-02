@@ -564,3 +564,6 @@ svg{width:18px;height:18px;stroke:currentColor;fill:none;stroke-width:1.7;stroke
   .svc-media{margin-top:26px;aspect-ratio:16/10;border-radius:14px}
 }
 @media (max-width:359px){.brand small{display:none}}
+
+/* small sizes: drop the back plate so the mark stays crisp */
+@media (max-width:520px){.brand .mk rect:first-of-type{display:none}}
