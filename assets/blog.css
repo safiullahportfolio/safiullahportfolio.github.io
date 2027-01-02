@@ -3,8 +3,8 @@
 /* index + article header */
 .phero h1{font-size:clamp(30px,4vw,52px);text-transform:none;line-height:1.05;letter-spacing:-.032em}
 .phero .crumb{margin-bottom:16px}
-.post-meta{font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--mut2);margin-top:16px;font-weight:500;display:flex;align-items:center;gap:10px;flex-wrap:wrap}
-.post-meta::before{content:'';width:22px;height:22px;flex:0 0 auto;border-radius:6px;background:url('/assets/mark-44.png') center/22px 22px no-repeat;filter:drop-shadow(0 3px 8px rgba(255,45,111,.45))}
+.post-meta{font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--mut2);margin-top:16px;font-weight:500;line-height:1.5}
+.post-meta::before{content:'';display:inline-block;vertical-align:-6px;width:20px;height:20px;margin-right:9px;border-radius:6px;background:url('/assets/mark-44.png') center/20px 20px no-repeat;filter:drop-shadow(0 3px 8px rgba(255,45,111,.45))}
 
 /* article body */
 .art{font-size:16.5px;line-height:1.78;color:#b8b8c2}
