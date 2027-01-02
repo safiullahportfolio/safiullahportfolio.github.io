@@ -41,8 +41,10 @@ svg{width:18px;height:18px;stroke:currentColor;fill:none;stroke-width:1.7;stroke
 .site-header{position:sticky;top:0;z-index:60;background:rgba(8,8,10,.72);
   border-bottom:1px solid var(--line2);backdrop-filter:blur(18px)}
 .hin{display:flex;align-items:center;justify-content:space-between;gap:24px;height:76px}
-.brand{display:flex;align-items:center;gap:12px;font-family:var(--fd);font-weight:700;color:var(--wht);font-size:18px;letter-spacing:-.01em}
-.brand img{width:34px;height:34px;border-radius:10px;box-shadow:0 6px 18px rgba(255,45,111,.3)}
+.brand{display:flex;align-items:center;gap:11px;font-family:var(--fd);font-weight:700;color:var(--wht);letter-spacing:-.01em}
+.brand .mk{width:36px;height:36px;flex:0 0 auto;filter:drop-shadow(0 8px 16px rgba(255,45,111,.45))}
+.brand span{font-family:var(--fd);font-weight:800;font-size:21px;letter-spacing:-.035em;line-height:1;color:var(--wht)}
+.brand .suf{color:var(--acc)}
 .brand small{display:block;font-family:var(--f);font-size:10px;letter-spacing:.18em;text-transform:uppercase;
   color:var(--mut2);font-weight:500;margin-top:2px}
 .nav{display:flex;align-items:center;gap:30px}
@@ -369,8 +371,10 @@ svg{width:18px;height:18px;stroke:currentColor;fill:none;stroke-width:1.7;stroke
 @media (max-width:980px){
   .wrap{padding:0 20px}
   .hin{height:66px}
-  .brand{font-size:17px}
-  .brand img{width:32px;height:32px}
+  .brand{gap:9px}
+  .brand .mk{width:32px;height:32px}
+  .brand span{font-size:19px}
+  .brand small{font-size:8.5px;letter-spacing:.16em;margin-top:5px}
   .hero{padding:44px 0 0}
   .hero-grid{grid-template-columns:1fr;gap:34px}
   .hero h1{font-size:clamp(34px,8.4vw,44px)}
@@ -434,7 +438,7 @@ svg{width:18px;height:18px;stroke:currentColor;fill:none;stroke-width:1.7;stroke
 }
 @media (max-width:520px){
   .hero h1{font-size:31px}
-  .brand small{display:none}
+  .brand span{font-size:18px}
   .btn{width:auto}
   .hero-cta .btn{width:100%}
 }
@@ -559,3 +563,4 @@ svg{width:18px;height:18px;stroke:currentColor;fill:none;stroke-width:1.7;stroke
   .svc-card.media .cbody{padding:18px 20px 22px}
   .svc-media{margin-top:26px;aspect-ratio:16/10;border-radius:14px}
 }
+@media (max-width:359px){.brand small{display:none}}
