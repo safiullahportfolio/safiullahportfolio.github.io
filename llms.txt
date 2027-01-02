@@ -9,6 +9,15 @@
 - Local SEO and Google Business Profile: setup, categories, reviews and local landing pages for Abu Dhabi, Dubai and the wider UAE.
 - Analytics: GA4, Search Console and Looker Studio reporting.
 
+## Service pages
+- SEO: https://safiullahportfolio.github.io/services/seo/
+- AI search (GEO and AEO): https://safiullahportfolio.github.io/services/ai-search/
+- Google and Meta Ads: https://safiullahportfolio.github.io/services/google-ads/
+- Website design and development: https://safiullahportfolio.github.io/services/web-design/
+- Local SEO and Google Business Profile: https://safiullahportfolio.github.io/services/local-seo/
+- Content: https://safiullahportfolio.github.io/services/content/
+- Analytics and reporting: https://safiullahportfolio.github.io/services/analytics/
+
 ## Pages
 - Home: https://safiullahportfolio.github.io/
 - Services: https://safiullahportfolio.github.io/services
